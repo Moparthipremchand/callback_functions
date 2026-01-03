@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>JavaScript Functions – MCQ Test</h1>
+
+        <div class="question">
+            <p>1. what will be the output for the following code?</p>
+
+            <pre>
+function test(callback1, callback2){
+    callback1()
+    console.log("2")
+    callback1()
+    console.log("8")
+    callback2()
+    console.log("9")
+    callback2()
+}
+test(()=>console.log("3"),()=>console.log("6"))
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A)3 2 3 8 6 9 6</label>
+                <label><input type="radio" name="ans1"> B) 3 3 2 6 8 6 9</label>
+                <label><input type="radio" name="ans1"> C) 3 2 3 6 8 9 6</label>
+                <label><input type="radio" name="ans1"> D) 3 3 6 2 8 9 6</label>
+            </div>
+            <div class="answer">
+                <h4>3 2 3 8 6 9 6</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>2. what will the following code output?</p>
+
+            <pre>
+function calculate(callback){
+    let result=callback(5, 15, 25)
+    console.log(result)
+}
+calculate(function(x,y,z){
+    return x*y-z
+})
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 50 </label>
+                <label><input type="radio" name="ans1"> B) 25 </label>
+                <label><input type="radio" name="ans1"> C) 75 </label>
+                <label><input type="radio" name="ans1"> D) 100 </label>
+            </div>
+            <div class="answer">
+                <h4>50</h4>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>3.what is the value of result in this code?</p>
+
+            <pre>
+function sumValues(callback) { 
+let result = callback(2, 3, 4); 
+console.log(result); 
+} 
+sumValues((a, b, c) => a + b * c); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A)14 </label>
+                <label><input type="radio" name="ans1"> B)10 </label>
+                <label><input type="radio" name="ans1"> C)9 </label>
+                <label><input type="radio" name="ans1"> D)12 </label>
+            </div>
+            <div class="answer">
+                <h4>NaN</h4>
+            </div>
+        </div>
+
+
+        <div class="question">
+            <p>4. What is printed to the console?</p>
+
+            <pre>
+function print(callback) { 
+callback(); 
+console.log("Finished"); 
+} 
+print(() => console.log("Started")); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Started Finished </label>
+                <label><input type="radio" name="ans1"> B)Finished Started </label>
+                <label><input type="radio" name="ans1"> C) Error </label>
+                <label><input type="radio" name="ans1"> D) Undefined </label>
+            </div>
+            <div class="answer">
+                <h4>Started Finished</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>5. What is the output of this function?</p>
+
+            <pre>
+unction execute(callback1, callback2) { 
+callback1(); 
+console.log("Middle"); 
+callback2(); 
+} 
+execute(() => console.log("First"), () => console.log("Second")); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) First Middle Second</label>
+                <label><input type="radio" name="ans1"> B) Middle First Second</label>
+                <label><input type="radio" name="ans1"> C) First Second Middle</label>
+                <label><input type="radio" name="ans1"> D) Error</label>
+            </div>
+            <div class="answer">
+                <h4>First step Second</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>6. What will console.log output in this example? </p>
+
+            <pre>
+function operation(callback) { 
+let result = callback(8, 4); 
+console.log(result); 
+} 
+operation((a, b) => a / b);
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 12 </label>
+                <label><input type="radio" name="ans1"> B) 4 </label>
+                <label><input type="radio" name="ans1"> C) 2 </label>
+                <label><input type="radio" name="ans1"> D)32 </label>
+            </div>
+            <div class="answer">
+                <h4>2</h4>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="question">
+            <p>7. What does the following code print? </p>
+
+            <pre>
+function runProcess(callback) { 
+callback(); 
+console.log("Running..."); 
+} 
+runProcess(() => console.log("Started")); 
+runProcess(() => console.log("In Progress")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Started Running… In Progress Running…</label>
+                <label><input type="radio" name="ans1"> B) Started Running… Running… In Progress</label>
+                <label><input type="radio" name="ans1"> C) Running… Started Running… In Progress</label>
+                <label><input type="radio" name="ans1"> D) Started In Progress Running…</label>
+            </div>
+            <div class="answer">
+                <h4>Started Running… In Progress Running…</h4>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="question">
+            <p>8. What is the output for this function?</p>
+
+            <pre>
+function calc(callback) { 
+let result = callback(10, 5); 
+console.log(result); 
+} 
+calc(function (x, y) { 
+return x - y; 
+}); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 5 </label>
+                <label><input type="radio" name="ans1"> B) 15 </label>
+                <label><input type="radio" name="ans1"> C) 10 </label>
+                <label><input type="radio" name="ans1"> D) -5 </label>
+            </div>
+            <div class="answer">
+                <h4>5</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>9. What will console.log print? </p>
+
+            <pre>
+function getResult(callback) { 
+let result = callback(6, 2); 
+console.log(result); 
+} 
+getResult((a, b) => a % b); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 0 </label>
+                <label><input type="radio" name="ans1"> B) 1 </label>
+                <label><input type="radio" name="ans1"> C) 2 </label>
+                <label><input type="radio" name="ans1"> D) 3 </label>
+            </div>
+            <div class="answer">
+                <h4>0</h4>
+            </div>
+        </div>
+
+
+        <div class="question">
+            <p>10. What is the value of result in this code?</p>
+
+            <pre>
+function compute(callback) { 
+let result = callback(7, 9, 3); 
+console.log(result); 
+} 
+compute((a, b, c) => (a * b) / c); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 21 </label>
+                <label><input type="radio" name="ans1"> B) 19 </label>
+                <label><input type="radio" name="ans1"> C) 27 </label>
+                <label><input type="radio" name="ans1"> D) 24 </label>
+            </div>
+            <div class="answer">
+                <h4>21</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>11. What will the console output be?</p>
+
+            <pre>
+function process(callback) { 
+callback(); 
+console.log("Processed"); 
+} 
+process(() => console.log("Initializing")); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Initializing Processed</label>
+                <label><input type="radio" name="ans1"> B) Processed Initializing</label>
+                <label><input type="radio" name="ans1"> C) Processed</label>
+                <label><input type="radio" name="ans1"> D) Undefined</label>
+            </div>
+            <div class="answer">
+                <h4>Initializing Processed</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>12. What is the value of result printed in this code?</p>
+
+            <pre>
+function sum(callback) { 
+let result = callback(12, 8, 4); 
+console.log(result); 
+} 
+sum((x, y, z) => x + y - z); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 16</label>
+                <label><input type="radio" name="ans1"> B) 12</label>
+                <label><input type="radio" name="ans1"> C) 24</label>
+                <label><input type="radio" name="ans1"> D) 14</label>
+            </div>
+            <div class="answer">
+                <h4>16</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>13. What will the following code output?</p>
+
+            <pre>
+function multiply(callback) { 
+let result = callback(3, 5); 
+console.log(result); 
+} 
+multiply((x, y) => x * y); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 15 </label>
+                <label><input type="radio" name="ans1"> B) 8 </label>
+                <label><input type="radio" name="ans1"> C) 10 </label>
+                <label><input type="radio" name="ans1"> D) 5 </label>
+            </div>
+            <div class="answer">
+                <h4>15</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>14. What is the value of result in this function?</p>
+
+            <pre>
+function subtract(callback) { 
+let result = callback(9, 4); 
+console.log(result); 
+} 
+subtract((a, b) => a - b); 
+
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 13 </label>
+                <label><input type="radio" name="ans1"> B) 5 </label>
+                <label><input type="radio" name="ans1"> C) 6 </label>
+                <label><input type="radio" name="ans1"> D) 1 </label>
+            </div>
+            <div class="answer">
+                <h4>5</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>15. What will the code print?</p>
+
+            <pre>
+function execute(callback1, callback2) { 
+callback1(); 
+console.log("Step"); 
+callback2(); 
+} 
+execute(() => console.log("Start"), () => console.log("End")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Start Step End</label>
+                <label><input type="radio" name="ans1"> B) Step Start End</label>
+                <label><input type="radio" name="ans1"> C) Start End Step </label>
+                <label><input type="radio" name="ans1"> D) Error </label>
+            </div>
+            <div class="answer">
+                <h4>Start Step End</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>16. What does the following code print?</p>
+
+            <pre>
+function sumValues(callback) { 
+let result = callback(2, 4); 
+console.log(result); 
+} 
+sumValues((x, y) => x + y);
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 6 </label>
+                <label><input type="radio" name="ans1"> B) 8 </label>
+                <label><input type="radio" name="ans1"> C) 2 </label>
+                <label><input type="radio" name="ans1"> D) 4 </label>
+            </div>
+            <div class="answer">
+                <h4>6</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>17. What is the result printed?</p>
+
+            <pre>
+function divide(callback) { 
+let result = callback(20, 4); 
+console.log(result); 
+} 
+divide((x, y) => x / y); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 5 </label>
+                <label><input type="radio" name="ans1"> B) 4 </label>
+                <label><input type="radio" name="ans1"> C) 6 </label>
+                <label><input type="radio" name="ans1"> D) 16 </label>
+            </div>
+            <div class="answer">
+                <h4>5</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>18. What will be the console output for this code?</p>
+
+            <pre>
+function showMessage(callback) { 
+callback(); 
+console.log("Message shown"); 
+} 
+showMessage(() => console.log("Alert!")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Alert! Message shown </label>
+                <label><input type="radio" name="ans1"> B) Message shown Alert! </label>
+                <label><input type="radio" name="ans1"> C) Alert! </label>
+                <label><input type="radio" name="ans1"> D) Undefined </label>
+            </div>
+            <div class="answer">
+                <h4>Alert! Message shown</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>19. What does the following code output? </p>
+
+            <pre>
+function calculateResult(callback) { 
+let result = callback(8, 2, 1); 
+console.log(result); 
+} 
+calculateResult((a, b, c) => a - b + c); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 7</label>
+                <label><input type="radio" name="ans1"> B) 5</label>
+                <label><input type="radio" name="ans1"> C) 6</label>
+                <label><input type="radio" name="ans1"> D) 9 </label>
+            </div>
+            <div class="answer">
+                <h4>7</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>20. What is the value printed for result?</p>
+
+            <pre>
+function add(callback) { 
+let result = callback(5, 3); 
+console.log(result); 
+} 
+add((x, y) => x + y); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) 7 </label>
+                <label><input type="radio" name="ans1"> B) 8 </label>
+                <label><input type="radio" name="ans1"> C) 5 </label>
+                <label><input type="radio" name="ans1"> D) 2 </label>
+            </div>
+            <div class="answer">
+                <h4>8</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>21. What will the output be for the following code?</p>
+
+            <pre>
+function funcA(callback1, callback2) { 
+callback1(); 
+console.log("A1"); 
+callback2(); 
+console.log("A2"); 
+} 
+function funcB(callback) { 
+console.log("B1"); 
+callback(); 
+console.log("B2"); 
+} 
+funcA(() => funcB(() => console.log("Inside B")), () => console.log("End of A")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A)B1 Inside B2 A1 End of A A2 </label>
+                <label><input type="radio" name="ans1"> B)A1 B1 Inside B B2 A2 End of A </label>
+                <label><input type="radio" name="ans1"> C)A1 B1 Inside B End of A B2 A2 </label>
+                <label><input type="radio" name="ans1"> D)B1 A1 Inside B B2 A2 End of A </label>
+            </div>
+            <div class="answer">
+                <h4>B1 Inside B2 A1 End of A A2</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>22. What will be printed to the console by the following code?</p>
+
+            <pre>
+function outerFunc(callback) { 
+console.log("Outer Start"); 
+callback(); 
+console.log("Outer End"); 
+} 
+function innerFunc(callback) { 
+console.log("Inner Start"); 
+callback(); 
+console.log("Inner End"); 
+} 
+outerFunc(() => innerFunc(() => console.log("Innermost"))); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Outer Start Inner Start Innermost Inner End Outer End</label>
+                <label><input type="radio" name="ans1"> B) Inner Start Outer Start Innermost Inner End Outer End</label>
+                <label><input type="radio" name="ans1"> C) Outer Start Innermost Inner Start Inner End Outer End</label>
+                <label><input type="radio" name="ans1"> D) Outer Start Inner Start Inner End Outer End Innermost</label>
+            </div>
+            <div class="answer">
+                <h4>Outer Start Inner Start Innermost Inner End Outer End</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>23. What is the result of the following code execution?</p>
+
+            <pre>
+function processA(callback1, callback2) { 
+callback1(); 
+callback2(); 
+console.log("ProcessA Done"); 
+} 
+function processB(callback) { 
+console.log("Start ProcessB"); 
+callback(); 
+console.log("End ProcessB"); 
+} 
+processA(() => processB(() => console.log("Inside ProcessB")), () => console.log("End of 
+ProcessA")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Start ProcessB Inside ProcessB End ProcessB ProcessA Done End
+                    of ProcessA </label>
+                <label><input type="radio" name="ans1"> B) Start ProcessB End ProcessB Inside ProcessB ProcessA Done End
+                    of ProcessA </label>
+                <label><input type="radio" name="ans1"> C) Inside ProcessB Start ProcessB End ProcessB End of ProcessA
+                    ProcessA Done </label>
+                <label><input type="radio" name="ans1"> D) Start ProcessB Inside ProcessB ProcessA Done End of ProcessA
+                </label>
+            </div>
+            <div class="answer">
+                <h4>Start ProcessB Inside ProcessB End ProcessB End of ProcessA ProcessA Done </h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>24. What will the following code print?</p>
+
+            <pre>
+function action1(callback1, callback2) { 
+callback1(); 
+console.log("Action 1"); 
+callback2(); 
+} 
+function action2() { 
+console.log("Action 2"); 
+} 
+function action3(callback) { 
+callback(); 
+console.log("Action 3"); 
+} 
+action1(() => action3(() => console.log("Start")), action2); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Start Action 3 Action 1 Action 2 </label>
+                <label><input type="radio" name="ans1"> B) Action 3 Start Action 2 Action 1</label>
+                <label><input type="radio" name="ans1"> C) Start Action 3 Action 2 Action 1</label>
+                <label><input type="radio" name="ans1"> D) Start Action 1 Action 3 Action 2</label>
+            </div>
+            <div class="answer">
+                <h4>Start Action 3 Action 1 Action 2</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>25. What will be the final result of this code?</p>
+
+            <pre>
+function step1(callback) { 
+console.log("Step 1"); 
+callback(); 
+} 
+function step2(callback1, callback2) { 
+callback1(); 
+console.log("Step 2"); 
+callback2(); 
+} 
+step2(() => step1(() => console.log("Inner Step 1")), () => console.log("Inner Step 2")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Step 1 Inner Step 1 Step 2 Inner Step 2 </label>
+                <label><input type="radio" name="ans1"> B) Inner Step 1 Step 1 Step 2 Inner Step 2</label>
+                <label><input type="radio" name="ans1"> C)Step 1 Step 2 Inner Step 1 Inner Step 2 </label>
+                <label><input type="radio" name="ans1"> D)Step 1 Step 2 Inner Step 2 Inner Step 1 </label>
+            </div>
+            <div class="answer">
+                <h4>Step 1 Inner Step 1 Step 2 Inner Step 2 </h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>26. What does this code print to the console? </p>
+
+            <pre>
+function first(callback) { 
+console.log("First"); 
+callback(); 
+} 
+function second(callback) { 
+console.log("Second"); 
+callback(); 
+} 
+function third() { 
+console.log("Third"); 
+} 
+first(() => second(third)); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) First Second Third </label>
+                <label><input type="radio" name="ans1"> B) Second First Third</label>
+                <label><input type="radio" name="ans1"> C) First Third Second</label>
+                <label><input type="radio" name="ans1"> D) First Third Second Third</label>
+            </div>
+            <div class="answer">
+                <h4>First Second Third</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>27. What will the following code output?</p>
+
+            <pre>
+function alpha(callback1, callback2) { 
+console.log("Alpha Start"); 
+callback1(); 
+console.log("Alpha Middle"); 
+callback2(); 
+console.log("Alpha End"); 
+} 
+function beta(callback) { 
+console.log("Beta Start"); 
+callback(); 
+console.log("Beta End"); 
+} 
+function gamma() { 
+console.log("Gamma"); 
+} 
+alpha(() => beta(gamma), () => console.log("Delta")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A)Alpha Start Beta Start Gamma Beta End Alpha Middle Delta Alpha
+                    End </label>
+                <label><input type="radio" name="ans1"> B) Alpha Start Gamma Beta End Alpha Middle Delta Alpha
+                    End</label>
+                <label><input type="radio" name="ans1"> C) Alpha Start Gamma Delta Alpha Middle Beta End Alpha
+                    End</label>
+                <label><input type="radio" name="ans1"> D) Alpha Start Beta Start Gamma Delta Alpha Middle Beta End
+                    Alpha End</label>
+            </div>
+            <div class="answer">
+                <h4>Alpha Start Beta Start Gamma start Gama End Beta End</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>28. What is the output for this code?</p>
+
+            <pre>
+function run1(callback) { 
+console.log("Run1 Start"); 
+callback(); 
+console.log("Run1 End"); 
+} 
+function run2(callback1, callback2) { 
+console.log("Run2 Start"); 
+callback1(); 
+console.log("Run2 Middle"); 
+callback2(); 
+console.log("Run2 End"); 
+} 
+run2(() => run1(() => console.log("Run1 Inner")), () => console.log("Run2 Inner")); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Run2 Start Run1 Start Run1 Inner Run1 End Run2 Middle Run2
+                    Inner Run2 End</label>
+                <label><input type="radio" name="ans1"> B) Run2 Start Run1 Start Run2 Inner Run1 End Run2 Middle Run2
+                    End</label>
+                <label><input type="radio" name="ans1"> C) Run2 Start Run2 Middle Run1 Start Run1 Inner Run1 End Run2
+                    Inner Run2 End</label>
+                <label><input type="radio" name="ans1"> D) Run2 Start Run1 Inner Run1 End Run2 Middle Run2 End</label>
+            </div>
+            <div class="answer">
+                <h4>Run2 Start Run1 Start Run1 Inner Run1 End Run2 Middle Run2 Inner Run2 End</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>29. What does the following code print?</p>
+
+            <pre>
+function firstAction(callback) { 
+console.log("Action 1"); 
+callback(); 
+} 
+function secondAction() { 
+console.log("Action 2"); 
+} 
+function thirdAction(callback) { 
+console.log("Action 3"); 
+callback(); 
+} 
+firstAction(() => thirdAction(secondAction)); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A)Action 1 Action 3 Action 2 </label>
+                <label><input type="radio" name="ans1"> B) Action 3 Action 1 Action 2 </label>
+                <label><input type="radio" name="ans1"> C) Action 1 Action 2 Action 3</label>
+                <label><input type="radio" name="ans1"> D) Action 2 Action 3 Action 1</label>
+            </div>
+            <div class="answer">
+                <h4>Action 1 Action 3 Action 2</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>30. What is printed when the following code is executed?</p>
+
+            <pre>
+function start(callback1, callback2) { 
+callback1(); 
+console.log("Start"); 
+callback2(); 
+} 
+function middle(callback) { 
+console.log("Middle"); 
+callback(); 
+} 
+function end() { 
+console.log("End"); 
+} 
+start(() => middle(() => console.log("Beginning")), end);
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Beginning Middle Start End</label>
+                <label><input type="radio" name="ans1"> B) Middle Beginning Start End</label>
+                <label><input type="radio" name="ans1"> C) Beginning Start Middle End</label>
+                <label><input type="radio" name="ans1"> D) Middle Start Beginning End</label>
+            </div>
+            <div class="answer">
+                <h4>Middle Start Beginning Middle end Start End</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>31. What will be the output of the following code?</p>
+
+            <pre>
+function funcA(callback1, callback2, callback3) { 
+  console.log("A1"); 
+  callback1(() => { 
+      console.log("A2"); 
+      callback2(); 
+      console.log("A3"); 
+  }); 
+  console.log("A4"); 
+  callback3(); 
+ } 
+ 
+ function funcB(callback) { 
+  console.log("B1"); 
+  callback(); 
+  console.log("B2"); 
+ } 
+ 
+ function funcC() { 
+  console.log("C1"); 
+ } 
+ 
+ funcA((innerCallback) => funcB(innerCallback), () => console.log("End of B"), funcC); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) A1 B1 A2 B2 End of B A3 A4 C1</label>
+                <label><input type="radio" name="ans1"> B) A1 B1 A2 B2 A3 End of B A4 C1</label>
+                <label><input type="radio" name="ans1"> C) A1 A2 B1 B2 A3 A4 End of B C1</label>
+                <label><input type="radio" name="ans1"> D) A1 A2 B1 B2 A4 A3 C1 End of B</label>
+            </div>
+            <div class="answer">
+                <h4>A1 B1 A2 End of B A3 B2 A4 C1</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>32. What will this program print to the console?</p>
+
+            <pre>
+function firstStep(callback1, callback2) { 
+console.log("First Step Start"); 
+callback1(() => { 
+console.log("First Step Mid"); 
+callback2(); 
+}); 
+console.log("First Step End"); 
+} 
+function secondStep(callback) { 
+console.log("Second Step Start"); 
+callback(); 
+console.log("Second Step End"); 
+} 
+function thirdStep(callback) { 
+console.log("Third Step Start"); 
+callback(); 
+console.log("Third Step End"); 
+} 
+firstStep(() => secondStep(() => console.log("Inside Second Step")), () => thirdStep(() => 
+console.log("Inside Third Step"))); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A)First Step Start Second Step Start Inside Second Step Second
+                    Step End First Step Mid Third Step Start Inside Third Step Third Step End First Step End </label>
+                <label><input type="radio" name="ans1"> B) First Step Start Second Step Start Inside Second Step First
+                    Step Mid Third Step Start Inside Third Step Third Step End Second Step End First Step End</label>
+                <label><input type="radio" name="ans1"> C) Second Step Start Inside Second Step Third Step Start Inside
+                    Third Step Third Step End First Step Start First Step End </label>
+                <label><input type="radio" name="ans1"> D) First Step Start First Step End Second Step Start Inside
+                    Second Step Second Step End First Step Mid Third Step Start Inside Third Step Third Step End
+                </label>
+            </div>
+            <div class="answer">
+                <h4>First Step Start Second Step Start Inside Second Step Second Step End First Step End</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>33. What will be printed by the following code?</p>
+
+            <pre>
+function alpha(callback1, callback2, callback3) { 
+  console.log("Alpha Start"); 
+  callback1(() => { 
+      console.log("Alpha Mid"); 
+      callback2(() => { 
+          console.log("Alpha End"); 
+          callback3(); 
+      }); 
+  }); 
+ } 
+ 
+ function beta(callback) { 
+  console.log("Beta Start"); 
+  callback(); 
+  console.log("Beta End"); 
+ } 
+ 
+ function gamma() { 
+  console.log("Gamma Start"); 
+  console.log("Gamma End"); 
+ } 
+ 
+ alpha((innerCallback) => beta(innerCallback), (innerCallback) => beta(innerCallback), gamma); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Alpha Start Beta Start Beta End Alpha Mid Beta Start Alpha
+                    End Gamma Start Gamma End </label>
+                <label><input type="radio" name="ans1"> B) Alpha Start Beta Start Beta End Alpha Mid Alpha End Gamma
+                    Start Gamma End</label>
+                <label><input type="radio" name="ans1"> C) Alpha Start Beta Start Alpha Mid Alpha End Beta End Gamma
+                    Start Gamma End</label>
+                <label><input type="radio" name="ans1"> D) Alpha Start Alpha Mid Beta Start Beta End Alpha End Gamma
+                    Start Gamma End</label>
+            </div>
+            <div class="answer">
+                <h4>Alpha Start Beta Start Alpha Mid Beta Start Alpha End Gamma Start Gamma End Beta End Beta End</h4>
+            </div>
+        </div>
+
+
+
+
+        <div class="question">
+            <p>34. What is the result of the following code execution?</p>
+
+            <pre>
+function outer(callback1, callback2, callback3) { 
+  console.log("Outer Start"); 
+  callback1(() => { 
+      console.log("Outer Mid"); 
+      callback2(() => { 
+          console.log("Outer End"); 
+          callback3(); 
+      }); 
+  }); 
+ } 
+ 
+ function middle(callback) { 
+  console.log("Middle Start"); 
+  callback(); 
+  console.log("Middle End"); 
+ } 
+ 
+ function inner() { 
+  console.log("Inner Action"); 
+ } 
+ 
+ outer((cb) => middle(cb), (cb) => middle(cb), inner);
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A)Outer Start Middle Start Middle End Outer Mid Middle Start
+                    Outer End Inner Action Middle End </label>
+                <label><input type="radio" name="ans1"> B) Outer Start Middle Start Outer Mid Outer End Inner Action
+                    Middle Start Middle End </label>
+                <label><input type="radio" name="ans1"> C) Outer Start Outer Mid Middle Start Middle End Outer End Inner
+                    Action </label>
+                <label><input type="radio" name="ans1"> D)Outer Start Outer Mid Middle Start Outer End Inner Action
+                    Middle End </label>
+            </div>
+            <div class="answer">
+                <h4>Outer Start Middle Start Outer Mid Middle Start Outer End Inner Action Middle End Middle End</h4>
+            </div>
+        </div>
+
+
+
+        <div class="question">
+            <p>35. What will be the final printed output? </p>
+
+            <pre>
+function main(callback1, callback2, callback3) { 
+  console.log("Main Start"); 
+  callback1(() => { 
+      console.log("Main Mid"); 
+      callback2(() => { 
+          console.log("Main End"); 
+          callback3(); 
+      }); 
+  }); 
+ } 
+ 
+ function sub1(callback) { 
+  console.log("Sub1 Start"); 
+  callback(); 
+  console.log("Sub1 End"); 
+ } 
+ 
+ function sub2() { 
+  console.log("Sub2 Start"); 
+  console.log("Sub2 End"); 
+ } 
+ 
+ main((cb) => sub1(cb), (cb) => sub1(cb), sub2); 
+            </pre>
+            <div class="options">
+                <label><input type="radio" name="ans1"> A) Main Start Sub1 Start Sub1 End Main Mid Sub1 Start Main End
+                    Sub2 Start Sub2 End </label>
+                <label><input type="radio" name="ans1"> B) Main Start Sub1 Start Sub1 End Main Mid Sub1 Start Sub2 Start
+                    Main End Sub2 End</label>
+                <label><input type="radio" name="ans1"> C) Main Start Sub1 Start Main Mid Main End Sub1 Start Sub2 Start
+                    Sub1 End Sub2 End</label>
+                <label><input type="radio" name="ans1"> D) Main Start Sub1 Start Sub1 End Main Mid Main End Sub2 Start
+                    Sub2 End</label>
+            </div>
+            <div class="answer">
+                <h4>Main Start Sub1 Start Main Mid Sub1 Start Main End Sub2 Start Sub2 End Sub1 End Sub1 End</h4>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+    <script src="script1.js"></script>
+</body>
+
+</html>
